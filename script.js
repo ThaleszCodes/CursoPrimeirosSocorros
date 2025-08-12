@@ -61,7 +61,7 @@ function scrollToOrder() {
 // Redirect to purchase
 function redirectToPurchase() {
     // Redirect to Kiwify payment page
-    window.open("https://pay.kiwify.com.br/h5Ttpvj", "_blank");
+    window.open("https://pay.kiwify.com.br/jZT9SdZ", "_blank");
 }
 
 // Animate elements on scroll
